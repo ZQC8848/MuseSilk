@@ -1,0 +1,18 @@
+.DS_Store
+Backup/
+*.dmp
+*.crash
+
+# 导出和媒体不进 git，放在 ~/Assets/<Project>/
+out/
+*.mov
+*.mp4
+*.exr
+*.dpx
+*.tif
+*.tiff
+*.png
+*.jpg
+*.bgeo
+*.bgeo.sc
+*.vdb

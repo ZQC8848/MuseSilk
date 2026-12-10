@@ -1,0 +1,3 @@
+[submodule "vendor/muse-lsl"]
+	path = vendor/muse-lsl
+	url = https://github.com/alexandrebarachant/muse-lsl.git
