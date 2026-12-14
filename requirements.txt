@@ -1,0 +1,8 @@
+-e vendor/muse-lsl
+# bitstring 5 removed Bits(bytes=...), which muse-lsl 2.5.3 still uses
+bitstring<5
+python-osc
+# muse_panel.py; also pulled in by muse-lsl, listed because the panel imports it directly
+matplotlib
+numpy
+pylsl

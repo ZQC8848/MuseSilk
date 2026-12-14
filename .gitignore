@@ -1,5 +1,7 @@
 .DS_Store
 Backup/
+# TD 递增保存的编号副本，内容和 MuseSilk.toe 相同
+toe/*.[0-9]*.toe
 *.dmp
 *.crash
 
@@ -16,3 +18,7 @@ out/
 *.bgeo
 *.bgeo.sc
 *.vdb
+
+# Python
+.venv/
+__pycache__/
